@@ -8,7 +8,7 @@ data-obsessed inventor · patented web-crawling pioneer
 
 ## 📡 About Me 🍀
 
-I’m Kristopher Kubicki, a software builder, entrepreneur, and licensed ham-radio tinkerer. Most of my work revolves around harvesting or generating data, and you’ll see that theme across my public repos: from smart-home device drivers and high-scale web crawlers to experimental audio pipelines, quantum-ready encryption, and diamond-based semiconductor R&D.
+I’m Kristopher Kubicki, a software builder, entrepreneur, and licensed ham-radio tinkerer. Most of my work revolves around harvesting or generating data, and you’ll see that theme across my public repos: from smart-home device drivers and high-scale web crawlers to experimental audio pipelines and diamond-based semiconductor R&D.
 
 I also work at [OpenBrand.com](https://openbrand.com) (formerly [Gap Intelligence](https://www.gapintelligence.com), [Deep.ad](https://deep.ad), [Traqline](https://www.traqline.com), and Competitive Promotion Report). Check out our [GitHub](https://github.com/GapIntelligence) for job postings and more, including details on our open-source [DAR (Data Archive Request) format](https://github.com/GapIntelligence/DAR-Schema), a powerful tool for data collection and analysis similar to an HTTP archive request file.
 
@@ -46,9 +46,6 @@ Momento is an image capture platform for stadiums and events. The system consist
 ### Artdrop 
 
 Artdrop is an automated art-purchasing bot. 🌌  It is a highly automated workflow for monitoring, alerting and acquiring art that is shipped and sold on the internet.  You can see a public feed of the software at [Drops.art](https://drops.art/). 
-
-### [Argon2 Quantum](https://github.com/KristopherKubicki/argon2_quantum) 
-Argon2 Quantum is an experimental fork of the [Argon2 key-derivation algorithm](https://en.wikipedia.org/wiki/Argon2) exploring attack-cost changes with quantum-circuit-assisted work factors.
 
 ### [Pangenome Project](https://github.com/pangenome)
 Working on super fast, lock-free pangenome graphs with Broad's [Poasta](https://github.com/pangenome/poasta) algorithm and [SeqRush](https://github.com/pangenome/seqrush), a seqwish-inspired engine based on a union-find core.  
