@@ -4,7 +4,7 @@ I like figuring out what changed while I wasn’t looking. Sometimes it’s a pr
 
 I live in Chicago and work at [OpenBrand](https://openbrand.com/). I co-founded [Hubitat](https://hubitat.com/) and spend a fair amount of my free time tinkering with cameras, radios and lights.
 
-[Project index](https://github.com/KristopherKubicki/KristopherKubicki/blob/main/PROJECTS.md) · [Patents](https://github.com/KristopherKubicki/KristopherKubicki/blob/main/PROJECTS.md#patents-and-research) · [ORCID 0009-0001-8074-6202](https://orcid.org/0009-0001-8074-6202)
+[Projects](https://github.com/KristopherKubicki/KristopherKubicki/blob/main/PROJECTS.md) · [Patents](https://github.com/KristopherKubicki/KristopherKubicki/blob/main/PROJECTS.md#patents-and-research) · [ORCID](https://orcid.org/0009-0001-8074-6202) · [YouTube](https://www.youtube.com/@KristopherKubicki)
 
 ## What did I miss?
 
