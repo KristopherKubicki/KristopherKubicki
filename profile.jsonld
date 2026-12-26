@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://orcid.org/0009-0001-8074-6202",
+  "name": "Kristopher Kubicki",
+  "givenName": "Kristopher",
+  "familyName": "Kubicki",
+  "url": "https://github.com/KristopherKubicki",
+  "sameAs": [
+    "https://www.linkedin.com/in/kriskubicki/",
+    "https://www.youtube.com/@KristopherKubicki",
+    "https://www.youtube.com/channel/UCpbnDHQgFD0ELda8MPSB3hA"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0009-0001-8074-6202",
+      "url": "https://orcid.org/0009-0001-8074-6202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "GitHub",
+      "value": "478212",
+      "url": "https://github.com/KristopherKubicki"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "YouTube",
+      "value": "UCpbnDHQgFD0ELda8MPSB3hA",
+      "url": "https://www.youtube.com/channel/UCpbnDHQgFD0ELda8MPSB3hA"
+    }
+  ]
+}
